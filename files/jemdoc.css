@@ -372,3 +372,12 @@ table.imgtable, table.imgtable td {
     border: none;
     text-align: left;
 }
+
+ul.pubs li {
+	margin-top: 0;
+	padding: 0.45em 0.6em;
+}
+
+ul.pubs li.pub-alt {
+	background: #f1f4f9;
+}
