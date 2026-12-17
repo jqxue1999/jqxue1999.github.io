@@ -375,20 +375,23 @@ table.imgtable, table.imgtable td {
 
 ul.pubs {
 	list-style: none;
-	padding-left: 0;
+	padding-left: 12px;
 }
 
 ul.pubs li {
 	position: relative;
 	margin-top: 0;
-	padding: 0.45em 0.6em 0.45em 3.4em;
-	counter-increment: pub -1;
+	padding: 0.45em 0.6em 0.45em 28px;
 }
 
 ul.pubs li::before {
-	content: "[" counter(pub) "]";
+	content: "";
 	position: absolute;
-	left: 0.6em;
+	left: 12px;
+	top: calc(0.45em + 0.5em);
+	width: 6px;
+	height: 6px;
+	background: #000;
 }
 
 ul.pubs li.pub-alt {
